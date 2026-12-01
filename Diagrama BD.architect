@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<architect-project version="1.0" appversion="1.0.9">
+ <project-name>Diagrama BD</project-name>
+ <print-settings numCopies="1" zoom="1.0" pageNumbersPrinted="true" orientation="1" paperWidth="612.0" paperHeight="792.0" leftBorder="50.0" rightBorder="50.0" topBorder="50.0" bottomBorder="50.0" />
+ <project-data-sources>
+  <data-source id="DS0">
+   <property key="Logical" value="PlayPen Database" />
+  </data-source>
+  <data-source id="DS2">
+   <property key="Connection Type" value="PostgreSQL" />
+   <property key="Logical" value="Bazar Reuse 2" />
+   <property key="JDBC URL" value="jdbc:postgresql://localhost:5432/bazar_reuse_java" />
+   <property key="UID" value="postgres" />
+   <property key="PWD" value="postgres" />
+   <property key="ca.sqlpower.architect.etl.kettle.database" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.port" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.hostname" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.repos.login" value="" />
+   <property key="ca.sqlpower.architect.etl.kettle.repos.password" value="" />
+  </data-source>
+ </project-data-sources>
+ <source-databases>
+  <database id="DB0" populated="true" UUID="4839c49b-faec-434d-adfe-a0c7576e7d49" dbcs-ref="DS2" name="Bazar Reuse 2" physicalName="Bazar Reuse 2" >
+   <catalog id="CAT1" populated="true" UUID="c24c4a3c-2461-4a03-8062-7a64816fa325" name="bazar_reuse_java" nativeTerm="database" physicalName="bazar_reuse_java" >
+    <schema id="SCH2" populated="false" UUID="a92726e8-466a-48dd-8e20-21728c4fe1d8" name="information_schema" nativeTerm="schema" physicalName="information_schema" >
+    </schema>
+    <schema id="SCH3" populated="false" UUID="01eb6a4d-0586-4c79-b46f-faaa7b787a6d" name="pg_catalog" nativeTerm="schema" physicalName="pg_catalog" >
+    </schema>
+    <schema id="SCH4" populated="true" UUID="b6bdcb5a-bea0-46f5-b851-ddf07617062c" name="public" nativeTerm="schema" physicalName="public" >
+     <table id="TAB5" populated="true" UUID="c2d9df78-cb3f-46e4-bd08-805152efce58" name="caixa" objectType="TABLE" physicalName="caixa" >
+      <remarks></remarks>
+      <folder id="FOLTAB51" populated="true" name="Columns" physicalName="Columns" type="1">
+       <column id="COL6" populated="true" UUID="8a9d0575-9189-46c4-947c-0cc933222d29" autoIncrement="true" defaultValue="nextval(&apos;caixa_id_caixa_seq&apos;::regclass)" name="id_caixa" nullable="0" physicalName="id_caixa" precision="10" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="serial" type="4" >
+        <remarks></remarks>
+       </column>
+       <column id="COL7" populated="true" UUID="35851879-e84a-4aee-8a9f-fa3614917e05" autoIncrement="false" name="data_caixa" nullable="0" physicalName="data_caixa" precision="13" referenceCount="1" scale="0" sourceDataTypeName="date" type="91" >
+        <remarks></remarks>
+       </column>
+       <column id="COL8" populated="true" UUID="7abf3e79-d98b-4811-a448-ac15498b0579" autoIncrement="false" defaultValue="0.00" name="saldo_inicial" nullable="0" physicalName="saldo_inicial" precision="10" referenceCount="1" scale="2" sourceDataTypeName="numeric" type="2" >
+        <remarks></remarks>
+       </column>
+       <column id="COL9" populated="true" UUID="aeea49b9-ef7e-47c1-8294-61747ac7c42f" autoIncrement="false" name="saldo_final" nullable="0" physicalName="saldo_final" precision="10" referenceCount="1" scale="2" sourceDataTypeName="numeric" type="2" >
+        <remarks></remarks>
+       </column>
+       </folder>
+       <folder id="FOLTAB53" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+       </folder>
+       <folder id="FOLTAB52" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+       </folder>
+       <folder id="FOLTAB54" populated="true" name="Indices" physicalName="Indices" type="4">
+       <index id="IDX10" populated="true" UUID="13a692fb-1787-4d28-b847-caee3ab10f8f" clustered="false" name="caixa_pkey" physicalName="caixa_pkey" primaryKeyIndex="true" unique="true" >
+        <index-column id="IDC11" populated="true" UUID="229c40ed-7979-4a4e-a46b-79f637c4fd40" ascendingOrDescending="UNSPECIFIED" column-ref="COL6" name="id_caixa" physicalName="id_caixa" />
+       </index>
+      </folder>
+     </table>
+     <table id="TAB12" populated="true" UUID="5398bda7-5d71-4388-a367-b50c8f7a4418" name="doador" objectType="TABLE" physicalName="doador" >
+      <remarks></remarks>
+      <folder id="FOLTAB121" populated="true" name="Columns" physicalName="Columns" type="1">
+       <column id="COL13" populated="true" UUID="d199ac1f-830e-49bf-8081-679981f78b24" autoIncrement="true" defaultValue="nextval(&apos;doador_id_doador_seq&apos;::regclass)" name="id_doador" nullable="0" physicalName="id_doador" precision="10" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="serial" type="4" >
+        <remarks></remarks>
+       </column>
+       <column id="COL14" populated="true" UUID="2e5ce85f-8f70-4390-b604-36ad18d4a7f1" autoIncrement="false" name="nome" nullable="0" physicalName="nome" precision="120" referenceCount="1" scale="0" sourceDataTypeName="varchar" type="12" >
+        <remarks></remarks>
+       </column>
+       <column id="COL15" populated="true" UUID="702f4eb7-d2c3-455b-a36a-fba4a7fcfc1c" autoIncrement="false" name="telefone" nullable="1" physicalName="telefone" precision="20" referenceCount="1" scale="0" sourceDataTypeName="varchar" type="12" >
+        <remarks></remarks>
+       </column>
+       </folder>
+       <folder id="FOLTAB123" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+       </folder>
+       <folder id="FOLTAB122" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+       </folder>
+       <folder id="FOLTAB124" populated="true" name="Indices" physicalName="Indices" type="4">
+       <index id="IDX16" populated="true" UUID="a7125b86-4421-4e8d-aeca-e104043ab816" clustered="false" name="doador_pkey" physicalName="doador_pkey" primaryKeyIndex="true" unique="true" >
+        <index-column id="IDC17" populated="true" UUID="78d5f650-03d2-4528-aed6-09ce9c9aecc9" ascendingOrDescending="UNSPECIFIED" column-ref="COL13" name="id_doador" physicalName="id_doador" />
+       </index>
+      </folder>
+     </table>
+     <table id="TAB18" populated="true" UUID="7d03c896-af77-448b-a61e-89d88e503919" name="peca" objectType="TABLE" physicalName="peca" >
+      <remarks></remarks>
+      <folder id="FOLTAB181" populated="true" name="Columns" physicalName="Columns" type="1">
+       <column id="COL19" populated="true" UUID="9a434495-ae2f-4a41-a778-f4d005efe6b1" autoIncrement="true" defaultValue="nextval(&apos;peca_id_peca_seq&apos;::regclass)" name="id_peca" nullable="0" physicalName="id_peca" precision="10" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="serial" type="4" >
+        <remarks></remarks>
+       </column>
+       <column id="COL20" populated="true" UUID="7f67624a-9229-4167-b961-4b1e1d988f58" autoIncrement="false" defaultValue="&apos;Não especificado&apos;::character varying" name="tipo" nullable="0" physicalName="tipo" precision="50" referenceCount="1" scale="0" sourceDataTypeName="varchar" type="12" >
+        <remarks></remarks>
+       </column>
+       <column id="COL21" populated="true" UUID="9587cf7e-0599-4855-ac14-9d4d256e7faa" autoIncrement="false" name="destino_triagem" nullable="0" physicalName="destino_triagem" precision="30" referenceCount="1" scale="0" sourceDataTypeName="varchar" type="12" >
+        <remarks></remarks>
+       </column>
+       <column id="COL22" populated="true" UUID="41de1b95-bee3-4581-b939-86da9f3e9b02" autoIncrement="false" name="preco" nullable="0" physicalName="preco" precision="10" referenceCount="1" scale="2" sourceDataTypeName="numeric" type="2" >
+        <remarks></remarks>
+       </column>
+       <column id="COL23" populated="true" UUID="620af330-26f9-4246-937d-1c67cc9fdd86" autoIncrement="false" name="id_doador" nullable="1" physicalName="id_doador" precision="10" referenceCount="2" scale="0" sourceDataTypeName="int4" type="4" >
+        <remarks></remarks>
+       </column>
+       <column id="COL24" populated="true" UUID="00514913-6fe1-4a6b-9be4-d21196a4ceb6" autoIncrement="false" name="id_transacao" nullable="1" physicalName="id_transacao" precision="10" referenceCount="2" scale="0" sourceDataTypeName="int4" type="4" >
+        <remarks></remarks>
+       </column>
+       </folder>
+       <folder id="FOLTAB183" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+       </folder>
+       <folder id="FOLTAB182" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+       </folder>
+       <folder id="FOLTAB184" populated="true" name="Indices" physicalName="Indices" type="4">
+       <index id="IDX25" populated="true" UUID="6e83e1f6-6af2-4d61-a318-97b1ea68b4c7" clustered="false" name="peca_pkey" physicalName="peca_pkey" primaryKeyIndex="true" unique="true" >
+        <index-column id="IDC26" populated="true" UUID="031b6c98-2e97-4465-9ae5-ad916cb8d773" ascendingOrDescending="UNSPECIFIED" column-ref="COL19" name="id_peca" physicalName="id_peca" />
+       </index>
+      </folder>
+     </table>
+     <table id="TAB27" populated="true" UUID="f2c1d106-129f-4671-b7f0-2754597b074d" name="transacao_saida" objectType="TABLE" physicalName="transacao_saida" >
+      <remarks></remarks>
+      <folder id="FOLTAB271" populated="true" name="Columns" physicalName="Columns" type="1">
+       <column id="COL28" populated="true" UUID="e4d73b6b-cbf9-4eb0-a862-192051655c64" autoIncrement="true" defaultValue="nextval(&apos;transacao_saida_id_transacao_seq&apos;::regclass)" name="id_transacao" nullable="0" physicalName="id_transacao" precision="10" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="serial" type="4" >
+        <remarks></remarks>
+       </column>
+       <column id="COL29" populated="true" UUID="7e92f899-0707-4ba7-8a68-d253c88f550d" autoIncrement="false" name="tipo_saida" nullable="0" physicalName="tipo_saida" precision="30" referenceCount="1" scale="0" sourceDataTypeName="varchar" type="12" >
+        <remarks></remarks>
+       </column>
+       <column id="COL30" populated="true" UUID="f1362565-1684-440c-9d57-7f6663a61549" autoIncrement="false" name="forma_pagamento" nullable="0" physicalName="forma_pagamento" precision="20" referenceCount="1" scale="0" sourceDataTypeName="varchar" type="12" >
+        <remarks></remarks>
+       </column>
+       <column id="COL31" populated="true" UUID="e913264b-f429-4d03-a25c-db7034c1f415" autoIncrement="false" name="data_saida" nullable="0" physicalName="data_saida" precision="13" referenceCount="1" scale="0" sourceDataTypeName="date" type="91" >
+        <remarks></remarks>
+       </column>
+       <column id="COL32" populated="true" UUID="7fe3a057-fa38-471b-b8f5-51ab9326173a" autoIncrement="false" defaultValue="0.00" name="valor_total" nullable="0" physicalName="valor_total" precision="10" referenceCount="1" scale="2" sourceDataTypeName="numeric" type="2" >
+        <remarks></remarks>
+       </column>
+       <column id="COL33" populated="true" UUID="2288653d-833e-4d79-8ba2-5fca1e8d1ad2" autoIncrement="false" name="id_caixa" nullable="0" physicalName="id_caixa" precision="10" referenceCount="2" scale="0" sourceDataTypeName="int4" type="4" >
+        <remarks></remarks>
+       </column>
+       <column id="COL34" populated="true" UUID="65853d02-a034-4d63-b1f6-619242a16600" autoIncrement="false" name="id_voucher" nullable="1" physicalName="id_voucher" precision="10" referenceCount="2" scale="0" sourceDataTypeName="int4" type="4" >
+        <remarks></remarks>
+       </column>
+       </folder>
+       <folder id="FOLTAB273" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+       </folder>
+       <folder id="FOLTAB272" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+       </folder>
+       <folder id="FOLTAB274" populated="true" name="Indices" physicalName="Indices" type="4">
+       <index id="IDX35" populated="true" UUID="0781f7aa-1e08-46ae-a3f4-3c289f2c1c79" clustered="false" name="transacao_saida_pkey" physicalName="transacao_saida_pkey" primaryKeyIndex="true" unique="true" >
+        <index-column id="IDC36" populated="true" UUID="7db8e5c6-87b0-40ab-830b-b8a9287d4a5f" ascendingOrDescending="UNSPECIFIED" column-ref="COL28" name="id_transacao" physicalName="id_transacao" />
+       </index>
+       <index id="IDX37" populated="true" UUID="c887fbe0-c652-4b92-9db4-1498b8c3fffc" clustered="false" name="transacao_saida_id_voucher_key" physicalName="transacao_saida_id_voucher_key" primaryKeyIndex="false" unique="true" >
+        <index-column id="IDC38" populated="true" UUID="be0b2beb-61ea-4aa1-b382-1ac3bfb7b2a5" ascendingOrDescending="ASCENDING" column-ref="COL34" name="id_voucher" physicalName="id_voucher" />
+       </index>
+      </folder>
+     </table>
+     <table id="TAB39" populated="true" UUID="4a190031-4c5d-49ab-aa0d-41bfbcf80f3d" name="voucher" objectType="TABLE" physicalName="voucher" >
+      <remarks></remarks>
+      <folder id="FOLTAB391" populated="true" name="Columns" physicalName="Columns" type="1">
+       <column id="COL40" populated="true" UUID="0becab40-30c2-4694-87e6-92620c121246" autoIncrement="true" defaultValue="nextval(&apos;voucher_id_voucher_seq&apos;::regclass)" name="id_voucher" nullable="0" physicalName="id_voucher" precision="10" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="serial" type="4" >
+        <remarks></remarks>
+       </column>
+       <column id="COL41" populated="true" UUID="6467684b-dd7e-4cc6-a5ad-247bf072cf7b" autoIncrement="false" name="codigo" nullable="0" physicalName="codigo" precision="20" referenceCount="1" scale="0" sourceDataTypeName="varchar" type="12" >
+        <remarks></remarks>
+       </column>
+       <column id="COL42" populated="true" UUID="24e2ee40-3d1c-4211-ac27-b1d3e552d524" autoIncrement="false" name="data_emissao" nullable="0" physicalName="data_emissao" precision="13" referenceCount="1" scale="0" sourceDataTypeName="date" type="91" >
+        <remarks></remarks>
+       </column>
+       <column id="COL43" populated="true" UUID="25b66c6e-2456-4258-a6b8-12093b29f9b0" autoIncrement="false" defaultValue="&apos;Disponivel&apos;::character varying" name="status" nullable="0" physicalName="status" precision="20" referenceCount="1" scale="0" sourceDataTypeName="varchar" type="12" >
+        <remarks></remarks>
+       </column>
+       <column id="COL44" populated="true" UUID="50a2f3e9-52dc-4407-8c3f-7448fdbe4378" autoIncrement="false" name="id_doador" nullable="1" physicalName="id_doador" precision="10" referenceCount="2" scale="0" sourceDataTypeName="int4" type="4" >
+        <remarks></remarks>
+       </column>
+       </folder>
+       <folder id="FOLTAB393" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+       </folder>
+       <folder id="FOLTAB392" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+       </folder>
+       <folder id="FOLTAB394" populated="true" name="Indices" physicalName="Indices" type="4">
+       <index id="IDX45" populated="true" UUID="9f99fdfc-8201-4fc8-841d-cd00b14c5bec" clustered="false" name="voucher_pkey" physicalName="voucher_pkey" primaryKeyIndex="true" unique="true" >
+        <index-column id="IDC46" populated="true" UUID="09ed8e8d-1a0a-4d65-8a7c-c7b028c1d232" ascendingOrDescending="UNSPECIFIED" column-ref="COL40" name="id_voucher" physicalName="id_voucher" />
+       </index>
+       <index id="IDX47" populated="true" UUID="d67914e1-eefd-466d-8ee2-8df996b4e38a" clustered="false" name="voucher_codigo_key" physicalName="voucher_codigo_key" primaryKeyIndex="false" unique="true" >
+        <index-column id="IDC48" populated="true" UUID="0362bbc0-c662-4601-aa76-8d190a3041e7" ascendingOrDescending="ASCENDING" column-ref="COL41" name="codigo" physicalName="codigo" />
+       </index>
+      </folder>
+     </table>
+    </schema>
+   </catalog>
+   <catalog id="CAT49" populated="true" UUID="5db67d03-3d64-4caa-a4fd-a7ae73de996e" name="postgres" nativeTerm="database" physicalName="postgres" >
+    <schema id="SCH50" populated="false" UUID="a4b52445-6576-4d43-8272-67d83c322126" name="information_schema" nativeTerm="schema" physicalName="information_schema" >
+    </schema>
+    <schema id="SCH51" populated="false" UUID="c2030b28-0004-4cd5-b9df-a66eb53f9d99" name="pg_catalog" nativeTerm="schema" physicalName="pg_catalog" >
+    </schema>
+    <schema id="SCH52" populated="true" UUID="c76e7fca-0fee-4009-b43f-5828de0db83e" name="public" nativeTerm="schema" physicalName="public" >
+    </schema>
+   </catalog>
+   <catalog id="CAT53" populated="true" UUID="382aee85-9728-4100-afe9-b6b3221690cd" name="template1" nativeTerm="database" physicalName="template1" >
+    <schema id="SCH54" populated="false" UUID="c34326f8-308d-4513-a5c9-d74471ffe3cd" name="information_schema" nativeTerm="schema" physicalName="information_schema" >
+    </schema>
+    <schema id="SCH55" populated="false" UUID="e398554e-aab8-4d38-b534-deb786c409d5" name="pg_catalog" nativeTerm="schema" physicalName="pg_catalog" >
+    </schema>
+    <schema id="SCH56" populated="true" UUID="843369f3-c995-406b-a3e7-9abb20890816" name="public" nativeTerm="schema" physicalName="public" >
+    </schema>
+   </catalog>
+   <relationships>
+    <relationship id="REL57" populated="true" UUID="17489636-e6b0-4b96-b325-9c880519f05b" deferrability="7" deleteRule="1" fk-table-ref="TAB27" fkCardinality="7" identifying="false" name="transacao_saida_id_caixa_fkey" physicalName="transacao_saida_id_caixa_fkey" pk-table-ref="TAB5" pkCardinality="2" updateRule="0" >
+     <column-mapping id="CMP58" populated="true" UUID="91cb1ebd-c1c9-4eca-94f5-827619101dce" fk-column-ref="COL33" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL6" />
+    </relationship>
+    <relationship id="REL59" populated="true" UUID="a62f179a-537c-49a8-90e7-434c5352a124" deferrability="7" deleteRule="1" fk-table-ref="TAB18" fkCardinality="7" identifying="false" name="peca_id_doador_fkey" physicalName="peca_id_doador_fkey" pk-table-ref="TAB12" pkCardinality="2" updateRule="0" >
+     <column-mapping id="CMP60" populated="true" UUID="f6b4311e-8631-4ab7-b738-1bdda4695dde" fk-column-ref="COL23" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL13" />
+    </relationship>
+    <relationship id="REL61" populated="true" UUID="4e1b9896-bf74-48af-88b0-49e7c3239d91" deferrability="7" deleteRule="1" fk-table-ref="TAB39" fkCardinality="7" identifying="false" name="voucher_id_doador_fkey" physicalName="voucher_id_doador_fkey" pk-table-ref="TAB12" pkCardinality="2" updateRule="0" >
+     <column-mapping id="CMP62" populated="true" UUID="0840f782-dc81-4804-8198-7de61202c731" fk-column-ref="COL44" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL13" />
+    </relationship>
+    <relationship id="REL63" populated="true" UUID="54f69818-eed8-471b-8678-fd7a90d07498" deferrability="7" deleteRule="2" fk-table-ref="TAB18" fkCardinality="7" identifying="false" name="peca_id_transacao_fkey" physicalName="peca_id_transacao_fkey" pk-table-ref="TAB27" pkCardinality="2" updateRule="0" >
+     <column-mapping id="CMP64" populated="true" UUID="4c9fbdf0-6cac-40a4-ba0a-b214aac7301d" fk-column-ref="COL24" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL28" />
+    </relationship>
+    <relationship id="REL65" populated="true" UUID="9b99ae00-9816-4857-a6a7-bc9138c8e823" deferrability="7" deleteRule="1" fk-table-ref="TAB27" fkCardinality="7" identifying="false" name="transacao_saida_id_voucher_fkey" physicalName="transacao_saida_id_voucher_fkey" pk-table-ref="TAB39" pkCardinality="2" updateRule="0" >
+     <column-mapping id="CMP66" populated="true" UUID="31038399-e69f-4ab9-8b60-1da1680ec60d" fk-column-ref="COL34" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL40" />
+    </relationship>
+   </relationships>
+  </database>
+ </source-databases>
+ <target-database id="ppdb" dbcs-ref="DS0">
+  <table id="TAB68" populated="true" UUID="864c3dc0-a344-4968-9f8f-5f101e6ba662" name="peca" objectType="TABLE" physicalName="peca" >
+   <remarks></remarks>
+   <folder id="FOLTAB681" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL69" populated="true" UUID="492e68ff-f1d5-4f4e-a0bc-4ec8946d9243" autoIncrement="true" defaultValue="nextval(&apos;peca_id_peca_seq&apos;::regclass)" name="id_peca" nullable="0" physicalName="id_peca" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" source-column-ref="COL19" sourceDataTypeName="serial" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL70" populated="true" UUID="35997be8-310c-41e4-8106-6085cdfa9184" autoIncrement="false" defaultValue="&apos;Não especificado&apos;::character varying" name="tipo" nullable="0" physicalName="tipo" precision="50" referenceCount="1" scale="0" source-column-ref="COL20" sourceDataTypeName="varchar" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL71" populated="true" UUID="d9bc9216-0ba4-41b8-866b-7ce6df397faf" autoIncrement="false" defaultValue="" name="destino_triagem" nullable="0" physicalName="destino_triagem" precision="30" referenceCount="1" scale="0" source-column-ref="COL21" sourceDataTypeName="varchar" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL72" populated="true" UUID="853f4d80-11cd-45a2-9d60-5e4bb320149e" autoIncrement="false" defaultValue="" name="preco" nullable="0" physicalName="preco" precision="10" referenceCount="1" scale="2" source-column-ref="COL22" sourceDataTypeName="numeric" type="2" userDefinedTypeUUID="115245ce-612c-4d6a-b559-6dd903dd959a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL73" populated="true" UUID="207caa76-7471-4f48-a9b0-491991a5753b" autoIncrement="false" defaultValue="" name="id_doador" nullable="1" physicalName="id_doador" precision="0" referenceCount="2" scale="0" source-column-ref="COL23" sourceDataTypeName="int4" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL74" populated="true" UUID="1c8d5171-3c25-4c0e-864d-bbf082bf99f7" autoIncrement="false" defaultValue="" name="id_transacao" nullable="1" physicalName="id_transacao" precision="0" referenceCount="2" scale="0" source-column-ref="COL24" sourceDataTypeName="int4" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB683" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB682" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB684" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX75" populated="true" UUID="9b7fdf79-3d32-4ac2-bf2d-7da49a6f7cf9" clustered="false" name="peca_pkey" physicalName="peca_pkey" primaryKeyIndex="true" unique="true" >
+     <index-column id="IDC76" populated="true" UUID="24985730-5998-4bba-b3a5-586f57dfa34f" ascendingOrDescending="UNSPECIFIED" column-ref="COL69" name="id_peca" physicalName="id_peca" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB77" populated="true" UUID="e68d50b5-d16c-45f0-9dea-370edbcaed36" name="caixa" objectType="TABLE" physicalName="caixa" >
+   <remarks></remarks>
+   <folder id="FOLTAB771" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL78" populated="true" UUID="4eada7bc-d9bc-4b93-b8c2-75696ba44340" autoIncrement="true" defaultValue="nextval(&apos;caixa_id_caixa_seq&apos;::regclass)" name="id_caixa" nullable="0" physicalName="id_caixa" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" source-column-ref="COL6" sourceDataTypeName="serial" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL79" populated="true" UUID="cb5380df-1579-4f6b-be7f-74a6ffe238f5" autoIncrement="false" defaultValue="" name="data_caixa" nullable="0" physicalName="data_caixa" precision="0" referenceCount="1" scale="0" source-column-ref="COL7" sourceDataTypeName="date" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    <column id="COL80" populated="true" UUID="20a081d2-4587-4e43-a78c-61a2044e4f94" autoIncrement="false" defaultValue="0.00" name="saldo_inicial" nullable="0" physicalName="saldo_inicial" precision="10" referenceCount="1" scale="2" source-column-ref="COL8" sourceDataTypeName="numeric" type="2" userDefinedTypeUUID="115245ce-612c-4d6a-b559-6dd903dd959a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL81" populated="true" UUID="54d2ed12-aa39-4891-8688-423bb51a48a3" autoIncrement="false" defaultValue="" name="saldo_final" nullable="0" physicalName="saldo_final" precision="10" referenceCount="1" scale="2" source-column-ref="COL9" sourceDataTypeName="numeric" type="2" userDefinedTypeUUID="115245ce-612c-4d6a-b559-6dd903dd959a" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB773" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB772" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB774" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX82" populated="true" UUID="da8e8f04-b420-45b2-980d-11b30e25c103" clustered="false" name="caixa_pkey" physicalName="caixa_pkey" primaryKeyIndex="true" unique="true" >
+     <index-column id="IDC83" populated="true" UUID="e3539a7b-8a12-464a-b912-33d04c80b5d0" ascendingOrDescending="UNSPECIFIED" column-ref="COL78" name="id_caixa" physicalName="id_caixa" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB84" populated="true" UUID="fbaf42d9-01d3-4a6b-b499-424302f38997" name="doador" objectType="TABLE" physicalName="doador" >
+   <remarks></remarks>
+   <folder id="FOLTAB841" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL85" populated="true" UUID="5289dd7a-69c5-4cda-847a-4f97c92e36cf" autoIncrement="true" defaultValue="nextval(&apos;doador_id_doador_seq&apos;::regclass)" name="id_doador" nullable="0" physicalName="id_doador" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" source-column-ref="COL13" sourceDataTypeName="serial" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL86" populated="true" UUID="fded19c9-4559-4ec0-ac10-4359b3796b66" autoIncrement="false" defaultValue="" name="nome" nullable="0" physicalName="nome" precision="120" referenceCount="1" scale="0" source-column-ref="COL14" sourceDataTypeName="varchar" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL87" populated="true" UUID="b6b59453-0614-4ec7-b5b0-336fd783bddf" autoIncrement="false" defaultValue="" name="telefone" nullable="1" physicalName="telefone" precision="20" referenceCount="1" scale="0" source-column-ref="COL15" sourceDataTypeName="varchar" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB843" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB842" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB844" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX88" populated="true" UUID="e1860aa9-e083-4b8d-b2e6-7489e4921340" clustered="false" name="doador_pkey" physicalName="doador_pkey" primaryKeyIndex="true" unique="true" >
+     <index-column id="IDC89" populated="true" UUID="f2ecfd29-4b7f-44ca-bad5-1426b574ccce" ascendingOrDescending="UNSPECIFIED" column-ref="COL85" name="id_doador" physicalName="id_doador" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB90" populated="true" UUID="67b56699-dcc4-4be1-9d49-eb2891492cd3" name="voucher" objectType="TABLE" physicalName="voucher" >
+   <remarks></remarks>
+   <folder id="FOLTAB901" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL91" populated="true" UUID="4ddaa2bd-bbbf-4751-a8cd-5d12d8a02780" autoIncrement="true" defaultValue="nextval(&apos;voucher_id_voucher_seq&apos;::regclass)" name="id_voucher" nullable="0" physicalName="id_voucher" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" source-column-ref="COL40" sourceDataTypeName="serial" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL92" populated="true" UUID="0259becc-17f3-44f1-8ba5-daaacd98888f" autoIncrement="false" defaultValue="" name="codigo" nullable="0" physicalName="codigo" precision="20" referenceCount="1" scale="0" source-column-ref="COL41" sourceDataTypeName="varchar" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL93" populated="true" UUID="c4cc1fa4-2afe-434b-9168-4cce3afc75a5" autoIncrement="false" defaultValue="" name="data_emissao" nullable="0" physicalName="data_emissao" precision="0" referenceCount="1" scale="0" source-column-ref="COL42" sourceDataTypeName="date" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    <column id="COL94" populated="true" UUID="10fe4513-ccb1-4eae-8ce5-d765c96312d0" autoIncrement="false" defaultValue="&apos;Disponivel&apos;::character varying" name="status" nullable="0" physicalName="status" precision="20" referenceCount="1" scale="0" source-column-ref="COL43" sourceDataTypeName="varchar" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL95" populated="true" UUID="64bfaf4a-a1cb-40d4-bd9d-88be1aeac2ea" autoIncrement="false" defaultValue="" name="id_doador" nullable="1" physicalName="id_doador" precision="0" referenceCount="2" scale="0" source-column-ref="COL44" sourceDataTypeName="int4" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB903" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB902" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB904" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX96" populated="true" UUID="96d59423-d29e-42ba-a24b-bb03e13ccf4e" clustered="false" name="voucher_pkey" physicalName="voucher_pkey" primaryKeyIndex="true" unique="true" >
+     <index-column id="IDC97" populated="true" UUID="ad15c6cb-4a3d-4113-ac2d-f2c2a61e497b" ascendingOrDescending="UNSPECIFIED" column-ref="COL91" name="id_voucher" physicalName="id_voucher" />
+    </index>
+    <index id="IDX98" populated="true" UUID="cbfe2727-ea0b-4182-8403-1d6a4739724b" clustered="false" name="voucher_codigo_key" physicalName="voucher_codigo_key" primaryKeyIndex="false" unique="true" >
+     <index-column id="IDC99" populated="true" UUID="67fb8400-48d0-487f-bf73-b3d3ea76eb35" ascendingOrDescending="ASCENDING" column-ref="COL92" name="codigo" physicalName="codigo" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB100" populated="true" UUID="e06d6b03-32d2-4773-9e65-ea38aff62da3" name="transacao_saida" objectType="TABLE" physicalName="transacao_saida" >
+   <remarks></remarks>
+   <folder id="FOLTAB1001" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL101" populated="true" UUID="a09debaf-37ad-4cac-b1cc-7860319b3efb" autoIncrement="true" defaultValue="nextval(&apos;transacao_saida_id_transacao_seq&apos;::regclass)" name="id_transacao" nullable="0" physicalName="id_transacao" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" source-column-ref="COL28" sourceDataTypeName="serial" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL102" populated="true" UUID="c6d9851e-1829-4039-b814-4ed3b5e8fde3" autoIncrement="false" defaultValue="" name="tipo_saida" nullable="0" physicalName="tipo_saida" precision="30" referenceCount="1" scale="0" source-column-ref="COL29" sourceDataTypeName="varchar" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL103" populated="true" UUID="8c85798c-c26b-4d47-bb2b-cdc20d58e82d" autoIncrement="false" defaultValue="" name="forma_pagamento" nullable="0" physicalName="forma_pagamento" precision="20" referenceCount="1" scale="0" source-column-ref="COL30" sourceDataTypeName="varchar" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL104" populated="true" UUID="d93f7022-b8f8-4c83-9645-fb0825f85876" autoIncrement="false" defaultValue="" name="data_saida" nullable="0" physicalName="data_saida" precision="0" referenceCount="1" scale="0" source-column-ref="COL31" sourceDataTypeName="date" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks></remarks>
+    </column>
+    <column id="COL105" populated="true" UUID="82744715-0d9e-4e14-ada6-af781709b99e" autoIncrement="false" defaultValue="0.00" name="valor_total" nullable="0" physicalName="valor_total" precision="10" referenceCount="1" scale="2" source-column-ref="COL32" sourceDataTypeName="numeric" type="2" userDefinedTypeUUID="115245ce-612c-4d6a-b559-6dd903dd959a" >
+     <remarks></remarks>
+    </column>
+    <column id="COL106" populated="true" UUID="d192c4a8-bcac-4f3f-911d-033168279d06" autoIncrement="false" defaultValue="" name="id_caixa" nullable="0" physicalName="id_caixa" precision="0" referenceCount="2" scale="0" source-column-ref="COL33" sourceDataTypeName="int4" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    <column id="COL107" populated="true" UUID="580bc263-c4df-4f96-8972-ea91e670ca54" autoIncrement="false" defaultValue="" name="id_voucher" nullable="1" physicalName="id_voucher" precision="0" referenceCount="2" scale="0" source-column-ref="COL34" sourceDataTypeName="int4" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks></remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1003" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1002" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1004" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX108" populated="true" UUID="8b3452ff-e797-4702-bce0-6f05cb11b512" clustered="false" name="transacao_saida_pkey" physicalName="transacao_saida_pkey" primaryKeyIndex="true" unique="true" >
+     <index-column id="IDC109" populated="true" UUID="9fe25758-ab18-492b-9c08-f3dffc3d5a29" ascendingOrDescending="UNSPECIFIED" column-ref="COL101" name="id_transacao" physicalName="id_transacao" />
+    </index>
+    <index id="IDX110" populated="true" UUID="2ee2c237-f60d-40bc-b8e7-9b377ce73a4f" clustered="false" name="transacao_saida_id_voucher_key" physicalName="transacao_saida_id_voucher_key" primaryKeyIndex="false" unique="true" >
+     <index-column id="IDC111" populated="true" UUID="299d22ac-874a-4c97-afe2-aa57d426b2d8" ascendingOrDescending="ASCENDING" column-ref="COL107" name="id_voucher" physicalName="id_voucher" />
+    </index>
+   </folder>
+  </table>
+  <relationships>
+   <relationship id="REL112" populated="true" UUID="472aa570-0302-490b-aa24-5012eefc6b2f" deferrability="7" deleteRule="1" fk-table-ref="TAB100" fkCardinality="7" identifying="false" name="transacao_saida_id_caixa_fkey" physicalName="transacao_saida_id_caixa_fkey" pk-table-ref="TAB77" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP113" populated="true" UUID="fc434d92-fb96-4b89-9319-f4c4e4ff14b8" fk-column-ref="COL106" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL78" />
+   </relationship>
+   <relationship id="REL114" populated="true" UUID="e36b07b5-ad07-460f-b403-6e1339b84434" deferrability="7" deleteRule="1" fk-table-ref="TAB68" fkCardinality="7" identifying="false" name="peca_id_doador_fkey" physicalName="peca_id_doador_fkey" pk-table-ref="TAB84" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP115" populated="true" UUID="e6693b7f-42f1-49da-98d8-79fa2f9a1e65" fk-column-ref="COL73" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL85" />
+   </relationship>
+   <relationship id="REL116" populated="true" UUID="dc911950-a1f9-4baa-83f6-50cc96db0f08" deferrability="7" deleteRule="1" fk-table-ref="TAB90" fkCardinality="7" identifying="false" name="voucher_id_doador_fkey" physicalName="voucher_id_doador_fkey" pk-table-ref="TAB84" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP117" populated="true" UUID="e8517e74-43de-45a0-9c67-1117f247734a" fk-column-ref="COL95" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL85" />
+   </relationship>
+   <relationship id="REL118" populated="true" UUID="67ae9df4-6ccb-468a-8015-496665264965" deferrability="7" deleteRule="1" fk-table-ref="TAB100" fkCardinality="7" identifying="false" name="transacao_saida_id_voucher_fkey" physicalName="transacao_saida_id_voucher_fkey" pk-table-ref="TAB90" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP119" populated="true" UUID="54db38c7-0005-4523-b561-4195868a41d2" fk-column-ref="COL107" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL91" />
+   </relationship>
+   <relationship id="REL120" populated="true" UUID="bb97e2ea-0ccd-420f-ae4e-ad1137f97b58" deferrability="7" deleteRule="2" fk-table-ref="TAB68" fkCardinality="7" identifying="false" name="peca_id_transacao_fkey" physicalName="peca_id_transacao_fkey" pk-table-ref="TAB100" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP121" populated="true" UUID="2cb2e86a-ff10-4dbb-b037-b5a75072c6de" fk-column-ref="COL74" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL101" />
+   </relationship>
+  </relationships>
+ </target-database>
+ <ddl-generator type="ca.sqlpower.architect.ddl.GenericDDLGenerator" allow-connection="true"> </ddl-generator>
+ <liquibase-settings useSeparateChangeSets="false" generateId="false" idStart="1"/>
+ <create-kettle-job-settings filePath="" jobName="" schemaName="" kettleJoinType="0" savingToFile="true" />
+ <play-pen zoom="1.0" viewportX="0" viewportY="0" relationship-style="rectilinear" names-displayLogicalNames="true" showPrimaryTag="true" showForeignTag="true" showAlternateTag="true" columnVisibility="ALL" relationshipLabelVisibility="true">
+  <table-pane table-ref="TAB68" x="316" y="45" bgColor="0xf0f0f0" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB77" x="960" y="358" bgColor="0xf0f0f0" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB84" x="317" y="402" bgColor="0xf0f0f0" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB90" x="648" y="396" bgColor="0xf0f0f0" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB100" x="690" y="137" bgColor="0xf0f0f0" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-link relationship-ref="REL114" pkConnection="0.24083769633507854" fkConnection="0.4507042253521127" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="72"/>
+  <table-link relationship-ref="REL116" pkConnection="0.5915492957746479" fkConnection="0.48484848484848486" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="33"/>
+  <table-link relationship-ref="REL120" pkConnection="0.4881889763779528" fkConnection="0.504424778761062" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL112" pkConnection="0.6502463054187192" fkConnection="0.5511811023622047" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="24"/>
+  <table-link relationship-ref="REL118" pkConnection="0.76" fkConnection="0.19642857142857142" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="72"/>
+ </play-pen>
+ <critic-manager>
+  <critic-grouping platformType="Generic" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PrimaryKeyCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.RelationshipMappingTypeCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.EmptyRelationshipCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericSequenceNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetDefaultOnColumnWithNoDefaultCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetNullOnNonNullableColumnCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DuplicateNameCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="DB2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DB2UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="H2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.H2UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="HSQLDB" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.HSQLDBUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="MySQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLCommentCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLReservedWordsCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="Oracle" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OraclePhysicalNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleReservedWordsCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="PostgreSQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PostgreSQLReservedWordsCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerUnsupportedFeaturesCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerReservedWordsCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2000" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2000UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2005" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2005UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+ </critic-manager>
+ <profiles topNCount="10">
+  </profiles>
+  <olap>
+  </olap>
+  <olap-gui>
+  </olap-gui>
+</architect-project>
